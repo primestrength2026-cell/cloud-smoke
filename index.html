@@ -1,0 +1,179 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cloud Smoke</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+}
+
+header{
+background:#ff5a00;
+padding:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.menu{
+display:flex;
+justify-content:center;
+gap:20px;
+background:#111;
+padding:15px;
+}
+
+.menu button{
+background:#ff5a00;
+border:none;
+color:white;
+padding:12px 20px;
+cursor:pointer;
+font-size:16px;
+border-radius:6px;
+}
+
+.menu button:hover{
+background:#ff7a00;
+}
+
+.section{
+display:none;
+padding:30px;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+}
+
+.card{
+background:#111;
+padding:15px;
+width:220px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px #ff5a00;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.price{
+color:#ff7a00;
+font-size:18px;
+margin:10px 0;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+padding:10px;
+text-decoration:none;
+display:block;
+border-radius:6px;
+font-weight:bold;
+}
+
+.whatsapp:hover{
+background:#1ebe5d;
+}
+
+.active{
+display:block;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+☁️ CLOUD SMOKE
+</header>
+
+<div class="menu">
+<button onclick="show('vape')">Vape</button>
+<button onclick="show('hookah')">Hookah</button>
+<button onclick="show('muassal')">Muassal</button>
+</div>
+
+<!-- VAPE -->
+<div id="vape" class="section active">
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x300">
+<h3>Vape Device</h3>
+<div class="price">20$</div>
+<a class="whatsapp"
+href="https://wa.me/96171710258?text=Hello%20I%20want%20Vape"
+target="_blank">Order on WhatsApp</a>
+</div>
+
+</div>
+</div>
+
+<!-- HOOKAH -->
+<div id="hookah" class="section">
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x300">
+<h3>Hookah Set</h3>
+<div class="price">45$</div>
+<a class="whatsapp"
+href="https://wa.me/96171710258?text=Hello%20I%20want%20Hookah"
+target="_blank">Order on WhatsApp</a>
+</div>
+
+</div>
+</div>
+
+<!-- MUASSAL -->
+<div id="muassal" class="section">
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x300">
+<h3>Muassal Flavor</h3>
+<div class="price">8$</div>
+<a class="whatsapp"
+href="https://wa.me/96171710258?text=Hello%20I%20want%20Muassal"
+target="_blank">Order on WhatsApp</a>
+</div>
+
+</div>
+</div>
+
+<script>
+
+function show(section){
+document.querySelectorAll('.section')
+.forEach(s=>s.classList.remove('active'));
+
+document.getElementById(section)
+.classList.add('active');
+}
+
+</script>
+
+</body>
+</html>
+```
